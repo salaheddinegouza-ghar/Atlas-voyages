@@ -1,0 +1,42 @@
+/* ===== Atlas Voyages - feuille de style commune ===== */
+:root {
+  --principale: #16284a;
+  --secondaire: #c8873a;
+  --fond: #f5f6f8;
+  --texte: #1e1e1e;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--texte); background: var(--fond); }
+
+/* En-tête et menu */
+.entete { display: flex; justify-content: space-between; align-items: center;
+          padding: 1rem 2rem; background: var(--principale); }
+.entete a { color: #fff; text-decoration: none; }
+.logo { font-size: 1.4rem; font-weight: bold; }
+nav a { margin-left: 1.2rem; }
+nav a:hover { color: var(--secondaire); }
+
+/* Contenu */
+.contenu { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+h1, h2 { color: var(--principale); }
+
+/* Cartes */
+.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.carte { background: #fff; border-radius: 8px; padding: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+
+/* Tableau */
+.tableau { width: 100%; border-collapse: collapse; background: #fff; }
+.tableau th { background: var(--principale); color: #fff; }
+.tableau th, .tableau td { padding: .6rem; border: 1px solid #ddd; text-align: left; }
+
+/* Formulaire */
+.formulaire { display: flex; flex-direction: column; gap: .7rem; max-width: 500px; }
+.formulaire input, .formulaire textarea { padding: .6rem; border: 1px solid #bbb; border-radius: 4px; }
+
+/* Bouton */
+.bouton { display: inline-block; padding: .6rem 1.2rem; background: var(--secondaire);
+          color: #fff; border: none; border-radius: 4px; text-decoration: none; cursor: pointer; }
+
+/* Pied de page */
+.pied { text-align: center; padding: 1rem; color: #fff; background: var(--principale); margin-top: 3rem; }
